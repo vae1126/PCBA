@@ -1,0 +1,14 @@
+# AD 自动生成
+__Previews/
+*.PrjPcbStructure
+History/
+*.OutJob
+
+# 编译输出
+Project Outputs/
+__CompiledDocuments/
+
+# 临时文件
+*.tmp
+*.bak
+~$*

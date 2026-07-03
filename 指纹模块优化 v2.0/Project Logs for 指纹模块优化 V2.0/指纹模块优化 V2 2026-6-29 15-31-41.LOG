@@ -1,0 +1,12 @@
+Added Component: Designator=RJ1(RJ45_3)
+Add component (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Brand"; Value = "HCTL(华灿天禄)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Detail"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/8173279.html?fromZone=l_c__%2522catalog%2522&spm=sc.cidn.xh27.zy.t___sc.gbn.xh20.zy.l&c=Q4&lcsc_vid=FFAKBlECE1dbBQJSRlYPUwBUR1AKVV0ARQMPVVBUFFMxVlNeRVRbV1xTTlBdUzsOAxUeFF5JWAIASQYPGQZABAsLWA%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part No"; Value = "C7205199"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "HC-RJ45-058-1-6"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VCC Pin=RJ1-1
+Added Pin To Net: NetName=GND Pin=RJ1-4
+Added Pin To Net: NetName=5V_RXD Pin=RJ1-7
+Added Pin To Net: NetName=5V_TXD Pin=RJ1-8
+Added Member To Class: ClassName=指纹模块优化 V2.0 Member=Component RJ1 HC-RJ45-058-1-6

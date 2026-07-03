@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=5V_TXD Pin=D4-1
+Removed Pin From Net: NetName=5V_RXD Pin=D4-2
+Change Component Comment : Designator=D4 Old Comment=PESD2USB3UX-TR New Comment=PESD5V0U2BT,215
+Change component parameters: Designator = "D4" ("D4"); Footprint = "SOT23-3N"; UniqueID = "\JFNOAOLN" ("\JFNOAOLN")
+Change component parameters (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Brand"; Value = "Nexperia(∞≤ ¿)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Detail"; Value = "VRWM=3V,VBR=4V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/86572.html?fromZone=l_b__%2522brand%2522&spm=sc.bidn.xh23.zy.t___sc.it.pd.pp&c=Q4&lcsc_vid=FFAKBlECE1dbBQJSRlYPUwBUR1AKVV0ARQMPVVBUFFMxVlNeR1ZcUFFSR1FeVTtW&alichlgref=https%3A%2F%2Flist.szlcsc.com%2F"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part No"; Value = "C85399"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "PESD5V0U2BT,215"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=5V_RXD Pin=D4-1
+Added Pin To Net: NetName=5V_TXD Pin=D4-2

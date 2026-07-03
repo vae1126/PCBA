@@ -1,0 +1,16 @@
+Added Component: Designator=JP1(GH 1.25-WI-8P)
+Add component (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Brand"; Value = "Bossie(博锡)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Detail"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/19218297.html?fromZone=s_s__%2522PH2.0-WS-8P%2522&spm=sc.gbn.xh1.zy.t___sc.it.hd.ss&c=Q4&lcsc_vid=FFAKBlECE1dbBQJSRlYPUwBUR1AKVV0ARQMPVVBUFFMxVlNeR1ZfUlxSQFBcUDtW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part No"; Value = "C18077896"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "PH2.0-WS-8P"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=JP1-1
+Added Pin To Net: NetName=fingerprint_RXD Pin=JP1-2
+Added Pin To Net: NetName=fingerprint_TXD Pin=JP1-3
+Added Pin To Net: NetName=VCC_3V3 Pin=JP1-4
+Added Pin To Net: NetName=TOUCH_OUT Pin=JP1-5
+Added Pin To Net: NetName=VCC_3V3 Pin=JP1-6
+Added Pin To Net: NetName=GND Pin=JP1-7
+Added Pin To Net: NetName=KEY Pin=JP1-8
+Added Member To Class: ClassName=指纹模块优化 V1.0 Member=Component JP1 HDR-1X8

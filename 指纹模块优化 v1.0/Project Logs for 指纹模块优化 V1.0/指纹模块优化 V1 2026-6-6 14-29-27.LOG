@@ -1,0 +1,129 @@
+Removed Pin From Net: NetName=MCU_TXD Pin=D4-1
+Removed Pin From Net: NetName=MCU_RXD Pin=D4-2
+Removed Pin From Net: NetName=MCU_RXD Pin=RJ1-1
+Removed Pin From Net: NetName=MCU_TXD Pin=RJ1-2
+Removed Pin From Net: NetName=MCU_RXD Pin=U1-3
+Removed Pin From Net: NetName=MCU_TXD Pin=U1-4
+Change Component Footprint: Designator=D1 Old Footprint=SMA  (TSS) New Footprint=SOD-123F
+Change Component Footprint: Designator=D2 Old Footprint=SMB（DO-214AA） New Footprint=SOD-123F
+Change Component Footprint: Designator=D3 Old Footprint=SMB（DO-214AA） New Footprint=SOD-123F
+Change Component Comment : Designator=D1 Old Comment=1N4148 New Comment=MBR0530T1G
+Change Component Comment : Designator=D3 Old Comment=SMBJ5.0A New Comment=SMF5.0A
+Change component parameters: Designator = "D2" ("D2"); Footprint = "SMB（DO-214AA）"; UniqueID = "\BSYYQKZR" ("\BSYYQKZR")
+Change component parameters (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Brand"; Value = "R+O(宏嘉诚)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Detail"; Value = "单向 3.3V 22.7A@10/1000us"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/54568752.html?fromZone=l_c__%2522catalog%2522&spm=sc.cidn.xh3.zy.t___sc.it.bc.2&c=Q4&lcsc_vid=FFAKBlECE1dbBQJSRlYPUwBUR1AKVV0ARQMPVVBUFFMxVlNeR1ZcU1BVTldfUztW"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part No"; Value = "C51891832"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "SMBJ3.3A"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D1" ("D1"); Footprint = "SMA  (TSS)"; UniqueID = "\SFWICNGB" ("\SFWICNGB")
+Change component parameters (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Brand"; Value = "onsemi(安森美)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Detail"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/83201.html?fromZone=s_s__%2522%25E7%25BB%25AD%25E6%25B5%2581%25E4%25BA%258C%25E6%259E%2581%25E7%25AE%25A1%2522&spm=sc.gbn.xh2.zy.t___sc.cidn.hd.ss&c=Q4&lcsc_vid=FFAKBlECE1dbBQJSRlYPUwBUR1AKVV0ARQMPVVBUFFMxVlNeR1ZcU1BVTldfUztW&alichlgref=https%3A%2F%2Fso.szlcsc.com%2F"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part No"; Value = "C82046"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "MBR0530T1G"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D3" ("D3"); Footprint = "SMB（DO-214AA）"; UniqueID = "\GNYTMJFE" ("\GNYTMJFE")
+Change component parameters (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Brand"; Value = "R+O(宏嘉诚)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Detail"; Value = "Vrm=5V/Vbr=6.4V/9.2V@43.5A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/20275582.html?fromZone=l_c__%2522catalog%2522&spm=sc.cidn.xh9.zy.t___sc.gbn.xh1.zy.l&c=Q4&lcsc_vid=FFAKBlECE1dbBQJSRlYPUwBUR1AKVV0ARQMPVVBUFFMxVlNeR1ZcU1BVTldfUztW"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part No"; Value = "C19077497"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "SMF5.0A"; VariantName = "[No Variations]"
+Added Component: Designator=Q4(SOT23-3N)
+Add component (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "BOM名称"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Brand"; Value = "SHIKUES （时科）"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Detail"; Value = "Vceo=25V/Ic=0.5A/Hfe=200-350"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/112498.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part No"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock No"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Q5(SOT23-3N)
+Add component (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "BOM名称"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Brand"; Value = "SHIKUES （时科）"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Detail"; Value = "Vceo=25V/Ic=0.5A/Hfe=200-350"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/112498.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part No"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock No"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R7(R 0402_L)
+Add component (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Brand"; Value = "VISHAY(威世)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Detail"; Value = "-1%-1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/904492.html?fromZone=s_s__%252210K%25200603%2522&spm=sc.gbn.xh28.zy.t___sc.it.hd.ss&c=Q4&lcsc_vid=FFAKBlECE1dbBQJSRlYPUwBUR1AKVV0ARQMPVVBUFFMxVlNeR1ZfU1BUQ1FZVDsOAxUeFF5JWAIASQYPGQZABAsLWA%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part No"; Value = "C844918"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R8(R 0402_L)
+Add component (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Brand"; Value = "VISHAY(威世)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Detail"; Value = "-1%-1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/904492.html?fromZone=s_s__%252210K%25200603%2522&spm=sc.gbn.xh28.zy.t___sc.it.hd.ss&c=Q4&lcsc_vid=FFAKBlECE1dbBQJSRlYPUwBUR1AKVV0ARQMPVVBUFFMxVlNeR1ZfU1BUQ1FZVDsOAxUeFF5JWAIASQYPGQZABAsLWA%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part No"; Value = "C844918"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R9(R 0402_L)
+Add component (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Brand"; Value = "VISHAY(威世)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Detail"; Value = "-1%-1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/904492.html?fromZone=s_s__%252210K%25200603%2522&spm=sc.gbn.xh28.zy.t___sc.it.hd.ss&c=Q4&lcsc_vid=FFAKBlECE1dbBQJSRlYPUwBUR1AKVV0ARQMPVVBUFFMxVlNeR1ZfU1BUQ1FZVDsOAxUeFF5JWAIASQYPGQZABAsLWA%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part No"; Value = "C844918"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R10(R 0402_L)
+Add component (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Brand"; Value = "VISHAY(威世)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Detail"; Value = "-1%-1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/904492.html?fromZone=s_s__%252210K%25200603%2522&spm=sc.gbn.xh28.zy.t___sc.it.hd.ss&c=Q4&lcsc_vid=FFAKBlECE1dbBQJSRlYPUwBUR1AKVV0ARQMPVVBUFFMxVlNeR1ZfU1BUQ1FZVDsOAxUeFF5JWAIASQYPGQZABAsLWA%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part No"; Value = "C844918"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R11(R 0402_L)
+Add component (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Brand"; Value = "VISHAY(威世)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Detail"; Value = "-1%-1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/904492.html?fromZone=s_s__%252210K%25200603%2522&spm=sc.gbn.xh28.zy.t___sc.it.hd.ss&c=Q4&lcsc_vid=FFAKBlECE1dbBQJSRlYPUwBUR1AKVV0ARQMPVVBUFFMxVlNeR1ZfU1BUQ1FZVDsOAxUeFF5JWAIASQYPGQZABAsLWA%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part No"; Value = "C844918"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R12(R 0402_L)
+Add component (AddParameter): Name = "Assembly"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Brand"; Value = "VISHAY(威世)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Detail"; Value = "-1%-1/10W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HyperLink"; Value = "https://item.szlcsc.com/904492.html?fromZone=s_s__%252210K%25200603%2522&spm=sc.gbn.xh28.zy.t___sc.it.hd.ss&c=Q4&lcsc_vid=FFAKBlECE1dbBQJSRlYPUwBUR1AKVV0ARQMPVVBUFFMxVlNeR1ZfU1BUQ1FZVDsOAxUeFF5JWAIASQYPGQZABAsLWA%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part No"; Value = "C844918"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=MCU_TXD Pin=Q4-2
+Added Pin To Net: NetName=MCU_RXD Pin=Q5-3
+Added Pin To Net: NetName=VCC Pin=R7-2
+Added Pin To Net: NetName=VCC_3V3 Pin=R8-2
+Added Pin To Net: NetName=MCU_TXD Pin=R9-1
+Added Pin To Net: NetName=VCC_3V3 Pin=R9-2
+Added Pin To Net: NetName=VCC Pin=R10-1
+Added Pin To Net: NetName=VCC_3V3 Pin=R11-1
+Added Pin To Net: NetName=VCC_3V3 Pin=R12-1
+Added Pin To Net: NetName=MCU_RXD Pin=R12-2
+Added Pin To Net: NetName=MCU_TXD Pin=U1-3
+Added Pin To Net: NetName=MCU_RXD Pin=U1-4
+Added Pin To Net: NetName=5V_RXD Pin=D4-2
+Added Pin To Net: NetName=5V_RXD Pin=Q4-3
+Added Pin To Net: NetName=5V_RXD Pin=R7-1
+Added Pin To Net: NetName=5V_RXD Pin=RJ1-1
+Added Net: Name=5V_RXD
+Added Pin To Net: NetName=5V_TXD Pin=D4-1
+Added Pin To Net: NetName=5V_TXD Pin=Q5-2
+Added Pin To Net: NetName=5V_TXD Pin=R10-2
+Added Pin To Net: NetName=5V_TXD Pin=RJ1-2
+Added Net: Name=5V_TXD
+Added Pin To Net: NetName=NetQ4_1 Pin=Q4-1
+Added Pin To Net: NetName=NetQ4_1 Pin=R8-1
+Added Net: Name=NetQ4_1
+Added Pin To Net: NetName=NetQ5_1 Pin=Q5-1
+Added Pin To Net: NetName=NetQ5_1 Pin=R11-2
+Added Net: Name=NetQ5_1
+Added Member To Class: ClassName=指纹模块优化 V1.0 Member=Component Q4 NPN-8050
+Added Member To Class: ClassName=指纹模块优化 V1.0 Member=Component Q5 NPN-8050
+Added Member To Class: ClassName=指纹模块优化 V1.0 Member=Component R7 10K-1%-1/10W
+Added Member To Class: ClassName=指纹模块优化 V1.0 Member=Component R8 10K-1%-1/10W
+Added Member To Class: ClassName=指纹模块优化 V1.0 Member=Component R9 10K-1%-1/10W
+Added Member To Class: ClassName=指纹模块优化 V1.0 Member=Component R10 10K-1%-1/10W
+Added Member To Class: ClassName=指纹模块优化 V1.0 Member=Component R11 10K-1%-1/10W
+Added Member To Class: ClassName=指纹模块优化 V1.0 Member=Component R12 10K-1%-1/10W
+Added Member To Class: ClassName=指纹模块优化 V1.0 Member=Component U1 PY32F003F18P6TU
